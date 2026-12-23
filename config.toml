@@ -1,0 +1,40 @@
+# Tema «Expediente M»: sólo para este simulador (Streamlit lee este archivo porque está junto a app.py).
+# Archivo impreso sobre grafito cálido: latón para el acento, hueso para las cifras, lacre para lo crítico.
+[theme]
+base = "dark"
+primaryColor = "#B89A5E"
+backgroundColor = "#1A1917"
+secondaryBackgroundColor = "#24231F"
+textColor = "#DDD6C7"
+linkColor = "#D2B77E"
+linkUnderline = false
+borderColor = "#3A3732"
+dataframeBorderColor = "#34322D"
+dataframeHeaderBackgroundColor = "#201F1C"
+dataframeHeaderTextColor = "#A8A194"
+showWidgetBorder = true
+baseRadius = "2px"
+buttonRadius = "2px"
+baseFontSize = 14
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, Segoe UI, sans-serif"
+headingFont = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, Segoe UI, sans-serif"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, Consolas, monospace"
+codeTextColor = "#D2B77E"
+codeBackgroundColor = "#201F1C"
+redColor = "#B4493D"
+redTextColor = "#D86C5E"
+greenColor = "#79AE8E"
+greenTextColor = "#7FB394"
+yellowColor = "#B89A5E"
+yellowTextColor = "#D2B77E"
+blueColor = "#7F9CC4"
+violetColor = "#8E62BC"
+orangeColor = "#CA6B3D"
+grayTextColor = "#A8A194"
+chartCategoricalColors = ["#C29733", "#5788C7", "#3CA977", "#8E62BC", "#CA6B3D", "#25A4B1", "#95A548", "#BF6AA5"]
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
